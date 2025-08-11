@@ -14,7 +14,7 @@ The goal is to turn historical data into actionable insight, bridging the gap be
 
 # Methodology
  
-##Data Retrieval
+## Data Retrieval
 The first stage involved obtaining a comprehensive dataset from Visual Crossing Weather Services, chosen for its extensive historical climate records and flexible data export formats.
 We specifically retrieved:
 
