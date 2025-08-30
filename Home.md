@@ -9,20 +9,6 @@ A predictive weather model for Trinidad and Tobago using historical weather data
 
 This data is used to train the model to predict the following for the different regions of Trinidad and Tobago:
 
-Max Actual Temp C
-Min Actual Temp C
-Average Actual Temp C
-Max Relative Temp C
-Min Relative Temp C
-Average Relative Temp C
-Dew Point C
-Humidity %
-WindSpeed MPH
-Cloud Cover %
-Visibiltiy Miles
-Precipiation mm
-This was done for the following regions
-
 San Juan-Laventille
 Point Fortin
 Penal-Debe
