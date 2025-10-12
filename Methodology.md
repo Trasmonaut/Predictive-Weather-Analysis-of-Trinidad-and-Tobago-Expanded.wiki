@@ -67,8 +67,6 @@ Frameworks Used:
 
 Flask – for API endpoints and serving model predictions.
 
-Django – for user authentication, admin panel, and database management.
-
 Materialize CSS – for a responsive, visually appealing front-end.
 
 Backend Workflow:
@@ -82,8 +80,6 @@ Model processes the request and returns the predicted values in JSON format.
 Frontend Features:
 
 Clean, mobile-friendly interface.
-
-Dynamic charts using Chart.js to visualize temperature and precipitation trends.
 
 Data tables for displaying historical trends alongside predictions.
 
