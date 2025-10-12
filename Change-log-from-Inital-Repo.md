@@ -21,6 +21,15 @@ Missing values for Precipiation, Solar Energy, Solar Radiation, Sea Level Pressu
 * Used heatmap generated from Visualzations to create 5 new orders for training targets, and Trained unique models based on each of them, resulting in an increase of accuracy to 97.66%, while including new data such as sunrise/sunset, etc.
 * Web app rewritten to temporarily use the model with highest accuracy.
 
-[Date 1/05/2025]
+[Date 1/08/2025]
+***
+
+## Initial Deployment on Render
+* Ran code through an optimizer for web code to create the best perfromance for a production environment.
+* Deployed on Render at https://tt-weather-predict.onrender.com/
+* Added project to resume
+* Completly redesigned the UI to fit into a respnonsive and modern UI 
+
+[Date 1/10/2025]
 
 
