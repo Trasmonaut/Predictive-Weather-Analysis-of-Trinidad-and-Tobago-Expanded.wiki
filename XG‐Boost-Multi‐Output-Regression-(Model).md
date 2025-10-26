@@ -12,6 +12,8 @@ This projects uses XGBoost machine learning prediction model to make all forecas
 * Time Series Data-
 * Regression -
 * Model-
+* MAE
+* RSME
 
 
 # Model Architecture
@@ -72,6 +74,6 @@ After comparing and contrasting the pros and cons of each model, difficulty in i
 `core_features = ['location_encoded', 'dayofweek', 'dayofyear', 'month', 'year']` - Input features used in prediction
 `targed_features=['avgtemp c','tempmax c','tempmin c', feelslikemax c','feelslikemin c','avgfeelsliketemp c',','feelslikemax c','feelslikemin c','avgfeelsliketemp c','humidity','dewpoint c', 'precipcover','precip','cloudcover','sealevelpressure','solarradiation','solarenergy','sunrise','sunset','visibility','windspeed','winddir']` - Predicated results Features
 
-When this project was in its early stages of creation, we attempted to only use a single weather XGB model to predict all 16+ categories of weather features. While this did work, since it later features relied on the relationships between themselves and the other features, it resulted in a model that signiciantly underfitted, often predicting temperature 5 -10 degrees C lower than actual temperature. This simple method had a MAE of 1.9896150080248702, and RSME of 3.5887129371050115
+When this project was in its early stages of creation, we attempted to only use a single weather XGB model to predict all 16+ categories of weather features. While this did work, since it later features relied on the relationships between themselves and the other features, it resulted in a model that signiciantly underfitted, often predicting temperature 5 -10 degrees C lower than actual temperature. This simple method had a MAE of 1.9896150080248702, and RSME of 3.5887129371050115. Seeing these very insufficent and horrible results, a change needed to be made.
 
 <img width="1489" height="489" alt="image" src="https://github.com/user-attachments/assets/1e0c8f25-3c6a-4d92-a835-e6988fa49e93" />
