@@ -9,9 +9,9 @@ This projects uses XGBoost machine learning prediction model to make all forecas
 
 ### Glossary
 
-> Time Series Data-
-> Regression -
-> Model-
+* Time Series Data-
+* Regression -
+* Model-
 
 
 # Model Architecture
@@ -24,33 +24,33 @@ The most important decision in creating a data sceince project that relies on a 
 
 One of the more popular models for Time Series prediction, which is why this was initally considered for this project. Best for detecting extreme weather events & long-term forecasts:
 Pros:
-✅ Handles complex, non-linear weather patterns.
-✅ Captures long-term dependencies in time series.
+* ✅ Handles complex, non-linear weather patterns.
+* ✅ Captures long-term dependencies in time series.
 Cons:
-❌ Computationally expensive, slow training.
-❌ Requires large datasets to generalize well.
+* ❌ Computationally expensive, slow training.
+* ❌ Requires large datasets to generalize well.
 
 
 ### ARMA / ARIMA (AutoRegressive Integrated Moving Average)
 
 Another very popular model for prediction of Time Series data. ARMA is sepcalized for stationary datasets, while ARIMA is taylored for Non-Stationary datasets. As a result, ARIMA would be more appropriate than ARMA for this application. Best for short-term temperature predictions when trends are stable:
 Pros:
-✅ Good for univariate time-series forecasting.
-✅ Works well with non-stationary data.
-✅ Simple to implement for continuous trends.
+* ✅ Good for univariate time-series forecasting.
+* ✅ Works well with non-stationary data.
+* ✅ Simple to implement for continuous trends.
 Cons:
-❌ Cannot handle multiple weather variables.
-❌ Assumes linear relationships.
-❌ Struggles with sudden weather changes.
+* ❌ Cannot handle multiple weather variables.
+* ❌ Assumes linear relationships.
+* ❌ Struggles with sudden weather changes.
 
 ### XGBoost (Extreme Gradient Boosting)
 
 A weather prediction model that captures non linear trends across multiple categories, allowing to observe seemingly unmatched trends, and how they can affect another variable. Best for short-to-medium-term forecasts & extreme weather classification:
 Pros:
-✅ Handles multiple variables efficiently.
-✅ Works well with missing/noisy data.
-✅ Fast training with GPU support.
-✅ Captures non-linear interactions.
+* ✅ Handles multiple variables efficiently.
+* ✅ Works well with missing/noisy data.
+* ✅ Fast training with GPU support.
+* ✅ Captures non-linear interactions.
 Cons:
-❌ Can be overkill for purely time-series forecasting.
-❌ Requires feature engineering for time-series data.
+* ❌ Can be overkill for purely time-series forecasting.
+* ❌ Requires feature engineering for time-series data.
