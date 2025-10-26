@@ -9,9 +9,9 @@ This projects uses XGBoost machine learning prediction model to make all forecas
 
 ### Glossary
 
-Time Series Data-
-Regression -
-Model-
+> Time Series Data-
+> Regression -
+> Model-
 
 
 # Model Architecture
