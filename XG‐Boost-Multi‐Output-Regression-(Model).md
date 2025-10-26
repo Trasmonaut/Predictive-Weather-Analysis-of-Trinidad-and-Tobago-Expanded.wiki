@@ -67,3 +67,9 @@ Ridge was never seriously considered for this project, as the way it makes predi
 
 After comparing and contrasting the pros and cons of each model, difficulty in implementation, and other factors which might affect the implementation of the projects, XGBOOST was choosen. RIDGE was never considered as a final model, only as a,"I wonder what would happen." LSTM may have resulted in higher accuracy, but required a larger dataset than what I used. While potentially it can be done with the existing dataset, it may have resulted in less accuracy, and was not a risk we wanted to take given our timeframe. ARIM/ARIMA while generally are good for this applciation, XGBOOST are typically considered better for this application, and thus XGBOOST was choosen over it.
 
+## Chained-Multioutput vs Single Model Regression
+
+`core_features = ['location_encoded', 'dayofweek', 'dayofyear', 'month', 'year']` - Input features used in prediction
+`targed_features=['avgtemp c','tempmax c','tempmin c', feelslikemax c','feelslikemin c','avgfeelsliketemp c',','feelslikemax c','feelslikemin c','avgfeelsliketemp c','humidity','dewpoint c', 'precipcover','precip','cloudcover','sealevelpressure','solarradiation','solarenergy','sunrise','sunset','visibility','windspeed','winddir']` - Predicated results Features
+
+When this project was in its early stages of creation, we attempted to only use a single weather XGB model to predict all 16+ categories of weather
