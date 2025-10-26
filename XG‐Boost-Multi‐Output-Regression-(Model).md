@@ -25,8 +25,7 @@ The most important decision in creating a data sceince project that relies on a 
 One of the more popular models for Time Series prediction, which is why this was initally considered for this project. Best for detecting extreme weather events & long-term forecasts:
 Pros:
 * ✅ Handles complex, non-linear weather patterns.
-* ✅ Captures long-term dependencies in time series.
-Cons:
+* ✅ Captures long-term dependencies in time series.Cons:
 * ❌ Computationally expensive, slow training.
 * ❌ Requires large datasets to generalize well.
 
