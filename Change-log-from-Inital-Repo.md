@@ -1,5 +1,29 @@
 # Changelog
 ***
+
+## TT Weather Predict has been updated [Version 0.3.01]
+
+### Changelog:
+ - Updated Training dataset to refelct missing data, from March 4th 2025 to April 6th 2026.
+-  Rewrote data collection method to allow for automation of colllection, processing and merging of data sets, allowing it to easily be appended unto old dataset for expanding training
+-  Reordered data processing order for multioutput regression to increase accuracy
+-  Reworked model training and hyper paramaters to allow for optimal model:
+    model = xgb.XGBRegressor(
+    n_estimators=3500,
+    max_depth=6,
+    eta=0.03,
+    learning_rate=0.03,
+    subsample=0.8,
+)
+-  Introduced SHAP analysis for weather models for further insight
+-  Updated models used on website 
+
+### Model Changes:
+-  Models were optimized for new changes to hyperparamaters with the new version of XGBoost Regression. This resulted in an average MAE decrease of 30-60%
+-  Overall weather prediction accuracy was increased from 96.86 to 98.03%
+
+[Date 07/04/26]
+***
 ## Expanded DataCleaner to include multiple categories originally excluded from the inital prediction alogirthms that we deemed unncessary. These include:
 * Wind Direction (0-360 degrees)
 * Sea Level Pressure (mb)
